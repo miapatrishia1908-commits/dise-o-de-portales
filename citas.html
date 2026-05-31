@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Cita | Luxury Drive</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">LUXURY DRIVE</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="estilo-de-vida.html">Estilo de Vida</a>
+            <a href="citas.html" class="activo">Citas</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Agenda una Experiencia VIP</h1>
+        <p>Completa el formulario inferior para programar una asesoría privada o un test drive exclusivo.</p>
+    </section>
+
+    <main class="contenedor-formulario-citas">
+        <form id="form-cita" class="formulario-luxury">
+            <div class="grupo-campo">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" placeholder="Ej. Ana Lorenzo" required>
+            </div>
+            
+            <div class="grupo-campo">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" placeholder="ana@ejemplo.com" required>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="modelo">Vehículo de Interés</label>
+                <select id="modelo" required>
+                    <option value="" disabled selected>Selecciona un modelo...</option>
+                    <option value="Macan">Porsche Macan</option>
+                    <option value="Taycan">Porsche Taycan Electric</option>
+                    <option value="Cayenne">Porsche Cayenne Coupe</option>
+                </select>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="fecha">Fecha Preferida</label>
+                <input type="date" id="fecha" required>
+            </div>
+
+            <button type="submit" class="btn-agendar" style="border: none; cursor: pointer; width: 100%; margin-top: 10px;">
+                Confirmar Solicitud de Reserva
+            </button>
+        </form>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
